@@ -4,7 +4,7 @@
 I write clean, scalable code and create tools that work 24/7.
 
 ## 🔗 About me
-we'll come up with something cool later, but not now. Books on the subject have been read:
+we'll come up with something cool later, but not now. Books have been read:
 * "Хакинг на примерах: уязвимости, взлом, защита" - Ярошенко А.А.
 * "A Pragmatic Programmer. The Journey from Apprentice to Master." - Andrew Hunt and David Thomas.
 
