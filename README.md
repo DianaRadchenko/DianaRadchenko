@@ -5,9 +5,16 @@ I write clean, scalable code and create tools that work 24/7.
 
 ## 🔗 About me
 we'll come up with something cool later, but not now. Books have been read:
-* "Хакинг на примерах: уязвимости, взлом, защита" - Ярошенко А.А.
+* "Хакинг на примерах: уязвимости, взлом, защита" - Ярошенко А.А. (“Hacking through Examples: Vulnerabilities, Hacking, and Protection” – A.A. Yaroshenko)
 * "A Pragmatic Programmer. The Journey from Apprentice to Master." - Andrew Hunt and David Thomas.
 
+the educational materials that I have successfully familiarized myself with:
+* Functional Programming in Python 3 (2021 year of completion)
+* Python: everything about OOP (2021)
+* AI programming (2023 year of completion) 
+* Tensorflow Keras - full course in machine learning (2024 year of completion)
+
+  
 ## ⚔️ Skills
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
